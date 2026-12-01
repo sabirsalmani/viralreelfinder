@@ -1,0 +1,10 @@
+services:
+  viralreelfinder:
+    build: .
+    container_name: viralreelfinder
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - APIFY_TOKEN=${APIFY_TOKEN}
+      - TZ=Asia/Kolkata
